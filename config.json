@@ -1,0 +1,73 @@
+{
+  "_version": "2.1",
+  "_description": "Color Bolts Sort Bot v2.1 — Anti-Fake X | Ads adaptativos | S23 Ultra",
+
+  "game": {
+    "name": "Color Bolts Sort Puzzle",
+    "package": "com.augustgame.screw.color.sort.puzzle"
+  },
+
+  "device": {
+    "resolution_x": 0,
+    "resolution_y": 0
+  },
+
+  "timing": {
+    "loop_interval": 0.8,
+    "tap_delay": 0.3,
+    "action_cooldown": 1.2,
+    "max_idle_cycles": 25
+  },
+
+  "bolts": {
+    "min_area": 250,
+    "max_area": 4000,
+    "circularity_min": 0.45,
+    "hsv_ranges": {
+      "red":    [[0, 80, 80], [10, 255, 255]],
+      "red2":   [[170, 80, 80], [180, 255, 255]],
+      "blue":   [[100, 80, 50], [135, 255, 255]],
+      "green":  [[40, 80, 50], [85, 255, 255]],
+      "yellow": [[20, 80, 100], [38, 255, 255]],
+      "orange": [[8, 80, 100], [18, 255, 255]],
+      "purple": [[130, 80, 50], [160, 255, 255]],
+      "pink":   [[160, 50, 50], [175, 255, 255]],
+      "white":  [[0, 0, 200], [180, 40, 255]],
+      "grey":   [[0, 0, 80], [180, 40, 200]]
+    }
+  },
+
+  "templates": {
+    "path": "templates/",
+    "threshold": 0.7
+  },
+
+  "offers": {
+    "enabled": true,
+    "scan_corners": true,
+    "corner_scan_size": 300,
+    "_note": "Solo detecta X en top 12% de pantalla y < 60px para evitar fake X"
+  },
+
+  "ads": {
+    "watch_reward_ads": true,
+    "max_watch_seconds": 120,
+    "_max_watch_note": "Tiempo MAXIMO absoluto de espera para un ad (120s = 2 min). El bot intenta detectar cuando el ad termina realmente antes.",
+    "close_intrusive_after_seconds": 12,
+    "_close_intrusive_note": "Intenta cerrar ads intrusivos solo despues de N segundos",
+    "reward_cooldown_cycles": 8,
+    "_strategy_note": "El bot NO toca X grandes ni X fuera del top 12% de pantalla para evitar fakes que llevan a Play Store"
+  },
+
+  "powerups": {
+    "auto_use": true,
+    "prefer_hammer": true
+  },
+
+  "debug": {
+    "save_screenshots": false,
+    "screenshot_path": "logs/screenshots/",
+    "debug_vision": false,
+    "log_level": "INFO"
+  }
+}
